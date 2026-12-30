@@ -2,6 +2,15 @@
 
 This directory is the release working copy for `dsh-plugin-figma-tools`.
 
+## Current distribution
+
+- Public source repository: <https://github.com/QiangGeGood/dsh-plugin-figma-tools>
+- Release tag: `v1.0.0` at commit `15300c7e7bd0d837c593c23d5e6ad0309bd09fb1`
+- Install index: <https://raw.githubusercontent.com/QiangGeGood/dsh-plugin-figma-tools/main/index.json>
+- The index source is pinned to that Git commit; it does not need npm.
+- `awesome-dsh-plugin` eligibility: the repository was created at `2026-12-30T07:14:51Z`, so its 24-hour age gate is satisfied after `2026-12-31T07:14:51Z`.
+- npm publication is not yet performed. The npm package metadata and tarball are prepared for when an npm login is available.
+
 ## Current candidate
 
 - Package name: `dsh-plugin-figma-tools`
