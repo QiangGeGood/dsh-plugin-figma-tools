@@ -1,0 +1,3 @@
+dist/
+.plugin-market-cache/
+node_modules/

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Figma tools",
+    "description": "Read-only Figma REST tools. Fetch design node trees and export frame images into the current workspace using a FIGMA_TOKEN credential with file_content:read access. No Figma editing or write operations are exposed."
+  }
+}

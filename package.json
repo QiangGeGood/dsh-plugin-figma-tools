@@ -1,0 +1,52 @@
+{
+  "name": "dsh-plugin-figma-tools",
+  "version": "1.0.0",
+  "description": "Read-only Figma REST tools for DSH: fetch node trees and export frame images into the current workspace.",
+  "license": "MIT",
+  "author": "zhangzhiqiang",
+  "homepage": "https://github.com/QiangGeGood/dsh-plugin-figma-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/QiangGeGood/dsh-plugin-figma-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/QiangGeGood/dsh-plugin-figma-tools/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "figma",
+    "design",
+    "tools"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "RELEASE.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "scripts": {
+    "prepack": "node scripts/validate-release.mjs",
+    "release:index": "node scripts/build-market-index.mjs",
+    "release:validate": "node scripts/validate-release.mjs",
+    "release:pack": "npm pack --pack-destination dist"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

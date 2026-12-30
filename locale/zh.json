@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Figma 工具",
+    "description": "只读 Figma REST 工具：使用具备 file_content:read 权限的 FIGMA_TOKEN 凭证，读取设计节点树并将画板图片导出到当前工作区。不提供 Figma 编辑或写入能力。"
+  }
+}

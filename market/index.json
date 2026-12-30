@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Huorong DSH plugins",
+    "zh": "火绒 DSH 插件"
+  },
+  "description": {
+    "en": "Plugins published by Huorong DSH tooling.",
+    "zh": "火绒 DSH 工具插件集合。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-figma-tools",
+      "title": {
+        "en": "Figma tools",
+        "zh": "Figma 工具"
+      },
+      "description": {
+        "en": "Read-only Figma REST tools. Fetch design node trees and export frame images into the current workspace using a FIGMA_TOKEN credential with file_content:read access. No Figma editing or write operations are exposed.",
+        "zh": "只读 Figma REST 工具：使用具备 file_content:read 权限的 FIGMA_TOKEN 凭证，读取设计节点树并将画板图片导出到当前工作区。不提供 Figma 编辑或写入能力。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSI2IiB5PSI3IiB3aWR0aD0iMTgiIGhlaWdodD0iMjIiIHJ4PSIzIiBmaWxsPSJub25lIiBzdHJva2U9IiM1QjhGRjkiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHJlY3QgeD0iMTIiIHk9IjEyIiB3aWR0aD0iMTgiIGhlaWdodD0iMTciIHJ4PSIzIiBmaWxsPSIjMEYxNzJBIiBmaWxsLW9wYWNpdHk9IjAuODUiIHN0cm9rZT0iI0Y2QTg0QiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8cGF0aCBkPSJNMTYgMThoMTBNMTYgMjJoNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRTZGMEZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjI1LjUiIGN5PSIyNC41IiByPSI0LjUiIGZpbGw9IiMwRjE3MkEiIHN0cm9rZT0iI0Y2QTg0QiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBhdGggZD0iTTI5IDI4bDMgMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRjZBODRCIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "zhangzhiqiang",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798614911,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ],
+      "homepage": "https://github.com/QiangGeGood/dsh-plugin-figma-tools#readme",
+      "repository": {
+        "url": "https://github.com/QiangGeGood/dsh-plugin-figma-tools"
+      }
+    }
+  ]
+}
