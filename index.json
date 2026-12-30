@@ -24,9 +24,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798614911,
+          "publishTimestamp": 1798615794,
           "source": {
-            "type": "npm"
+            "type": "git",
+            "url": "https://github.com/QiangGeGood/dsh-plugin-figma-tools",
+            "commit": "15300c7e7bd0d837c593c23d5e6ad0309bd09fb1"
           },
           "engines": {
             "dsh": "^0.3.0-rc.5"
